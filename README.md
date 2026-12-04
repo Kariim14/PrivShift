@@ -31,11 +31,11 @@ defensive monitoring and remediation.
 
 | Member | Name | Responsibility |
 |---|---|---|
-| M1 | Kareem | Technical Lead and Integration |
-| M2 | Sakr | Windows Environment |
-| M3 | Mahmoud | Vulnerability Assessment |
-| M4 | Judy | Laboratory and Practical Work |
-| M5 | Ganna | Laboratory and Practical Work |
+| M1 | Kareem | Offensive Security & Integration Lead |
+| M2 | Sakr | Windows Systems & Security Configuration Engineer |
+| M3 | Mahmoud | Reconnaissance & Vulnerability Assessment Analyst |
+| M4 | Judy | Windows Security Monitoring & Defensive Analysis Engineer |
+| M5 | Ganna | Laboratory Validation & Security Visualization Developer |
 
 ## Development Approach
 
