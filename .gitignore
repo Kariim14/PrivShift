@@ -1,0 +1,68 @@
+# Virtual machines
+*.vmdk
+*.qcow2
+*.vdi
+*.vhd
+*.vhdx
+*.vmx
+*.vmxf
+*.vmsn
+*.vmsd
+*.vmem
+*.nvram
+*.lck
+*.lck/
+
+# Installation media and archives
+*.iso
+*.ova
+*.ovf
+*.7z
+*.7z.*
+*.zip
+*.tar.gz
+
+# Compiled binaries
+*.exe
+*.dll
+*.bin
+*.msi
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials*
+secrets*
+passwords*
+
+# Sensitive evidence
+*.pcap
+*.pcapng
+*.evtx
+*.dmp
+*.log
+raw-evidence/
+private/
+vm-backups/
+vm-working/
+setup-files/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# JavaScript
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
