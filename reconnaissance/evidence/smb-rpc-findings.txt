@@ -1,0 +1,20 @@
+Target: FIN-WKS02
+IP: 10.10.90.20
+
+SMB:
+- SMB share enumeration successful.
+- IPC$: Access granted.
+- C$: Access denied.
+- ADMIN$: Access denied.
+- SMB1 disabled on target.
+- SMB2 enabled on target.
+
+RPC:
+- srvinfo successful.
+- OS version: 10.0.
+- Platform ID: 500.
+- enumdomains: NT_STATUS_CONNECTION_DISCONNECTED.
+- querydominfo: NT_STATUS_CONNECTION_DISCONNECTED.
+
+Note:
+RPC domain enumeration remains inconclusive.

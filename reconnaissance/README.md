@@ -1,0 +1,3 @@
+# A1 evidence
+
+Network inventory, initial privileges, service inventory and SMB/RPC summary are documented here. The original Kali files are included unchanged in `evidence/`: `initial-recon.nmap`, `initial-recon.xml`, `initial-recon.gnmap`, `os-detection.txt` and `smb-rpc-findings.txt`. All five matched the original Kali SHA-256 manifest. The original manifest is retained as `SHA256SUMS-kali-original.txt`; its absolute paths are not portable. Run `sha256sum -c SHA256SUMS.txt` from `evidence/` to verify the five files using relative paths. The SMB/RPC text is a saved findings summary, not a complete raw terminal transcript. The screenshot evidence is in `../screenshots-redacted/`. A1 was accepted by the technical lead; no repeat scan is required.

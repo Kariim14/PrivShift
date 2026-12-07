@@ -1,0 +1,4 @@
+# Nmap 7.991 scan initiated Sun Dec  6 20:40:58 2026 as: /usr/lib/nmap/nmap -n -Pn -sT -sV -p 135,139,445,3389 -oA /home/kali/Project9/evidence/A1/initial-recon 10.10.90.20
+Host: 10.10.90.20 ()	Status: Up
+Host: 10.10.90.20 ()	Ports: 135/filtered/tcp//msrpc///, 139/filtered/tcp//netbios-ssn///, 445/filtered/tcp//microsoft-ds///, 3389/open/tcp//ms-wbt-server//Microsoft Terminal Services/
+# Nmap done at Sun Dec  6 20:41:06 2026 -- 1 IP address (1 host up) scanned in 7.71 seconds
